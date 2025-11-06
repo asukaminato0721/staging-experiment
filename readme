@@ -1,0 +1,16 @@
+Reconciling Abstraction with High Performance:
+A Rust approach
+
+translate the original metaocaml impl to rust.
+
+using [crabtime](https://docs.rs/crabtime/latest/crabtime/) to do staging.
+
+```
+cargo run -r
+```
+
+to see the result.
+
+---
+
+ref https://dl.acm.org/doi/10.1561/2500000038
